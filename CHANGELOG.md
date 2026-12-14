@@ -4,6 +4,12 @@
 
 All notable changes to this bundle. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [SemVer](https://semver.org/) and come from the Git tags.
 
+## [0.2.1] - 2026-12-15
+
+### Changed
+
+- Requires `dmstr/openapi-json-schema-bundle` `^0.7.0`; `^0.6` is no longer allowed. It installs next to `dmstr/api-configuration-bundle` only from the release of that bundle that allows 0.7 as well. The bundle's own code is unchanged: it does not call the dependency's `InputSchemaValidator`, whose exception classes changed in 0.7.0.
+
 ## [0.2.0] - 2026-12-14
 
 Support for the current dmstr dependency lines. This is a minor release because the raised minimums drop the previous lines; the code of the bundle and its public API are unchanged.
