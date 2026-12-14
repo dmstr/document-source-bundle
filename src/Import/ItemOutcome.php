@@ -8,7 +8,7 @@ namespace Dmstr\DocumentSource\Import;
 
 /**
  * Result of importing one item ({@see ImportSinkInterface::import()}):
- * created, replaced, skipped (unchanged and embedded), unpublished (the
+ * created, replaced, skipped (unchanged and already processed), unpublished (the
  * source marks the file as not published; it is not imported)
  * or failed with a reason. The status strings are the counter keys of the
  * sync report.

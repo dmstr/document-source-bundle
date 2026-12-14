@@ -21,8 +21,9 @@ use Symfony\Component\HttpKernel\Bundle\AbstractBundle;
  * import port the application implements ({@see Import\ImportSinkInterface}).
  *
  * The bundle never registers a `League\Flysystem\FilesystemOperator`
- * service: in the host application that service type is the document
- * store, and a source filesystem must never be autowired in its place.
+ * service: in a host application that service type is usually its own
+ * document storage, and a source filesystem must never be autowired in
+ * its place.
  *
  * Configuration (`dmstr_document_source`):
  *

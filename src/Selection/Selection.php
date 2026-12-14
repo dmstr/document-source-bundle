@@ -130,7 +130,7 @@ final class Selection implements \IteratorAggregate
      * The bytes are not interpreted: binary content, NUL bytes and invalid
      * UTF-8 pass through unchanged.
      *
-     * @param int $maxBytes size limit in bytes (the application's non-HTTP upload limit)
+     * @param int $maxBytes size limit in bytes, chosen by the application
      */
     public function read(SelectedFile $file, int $maxBytes): ReadResult
     {

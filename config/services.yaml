@@ -4,7 +4,7 @@
 # tag the bundle relies on is declared explicitly in this file.
 #
 # Deliberately NOT registered: League\Flysystem\FilesystemOperator. In the
-# host app that service type is the document store; source filesystems are
+# host app that service type is usually its own storage; source filesystems are
 # built per connection by SourceFilesystemFactory and never autowired.
 services:
     _defaults:
