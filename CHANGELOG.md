@@ -4,6 +4,24 @@
 
 All notable changes to this bundle. The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/); versions follow [SemVer](https://semver.org/) and come from the Git tags.
 
+## [0.2.0] - Unreleased
+
+Support for the current dmstr dependency lines. This is a minor release because the raised minimums drop the previous lines; the code of the bundle and its public API are unchanged.
+
+### Changed
+
+- **dmstr/api-configuration-bundle `^0.9` is required** (before: `^0.7`) and **dmstr/openapi-json-schema-bundle `^0.6`** (before: `^0.5`). Applications that pin api-configuration-bundle 0.7 or openapi-json-schema-bundle 0.5 stay on 0.1.0.
+- Connection type, health probe, seed command and file selection behave as before: the bundle always registers the `filesystem` type, so the boolean unified schema `false` of openapi-json-schema-bundle 0.6 (no provider registered) does not apply.
+- The test kernel runs against dmstr/api-platform-utils-bundle `^0.11` (require-dev, before: `^0.6`).
+
+### Upgrade
+
+- Run `bin/console cache:pool:clear cache.app` after the upgrade, as the changelogs of openapi-json-schema-bundle 0.6.0 and api-configuration-bundle 0.8.0 recommend: a warm `cache.app` keeps serving the unified schema built by openapi-json-schema-bundle 0.5 until `cache_ttl` expires.
+
+### Requirements
+
+- PHP >= 8.5, Symfony 7.4, dmstr/api-configuration-bundle 0.9, dmstr/openapi-json-schema-bundle 0.6, Doctrine ORM 3, league/flysystem 3.
+
 ## [0.1.0] - 2026-11-25
 
 Initial public release.
@@ -27,4 +45,5 @@ Initial public release.
 - Licence: MIT.
 - PHP >= 8.5, Symfony 7.4, dmstr/api-configuration-bundle 0.7, dmstr/openapi-json-schema-bundle 0.5, Doctrine ORM 3, league/flysystem 3.
 
+[0.2.0]: https://github.com/dmstr/document-source-bundle/compare/0.1.0...HEAD
 [0.1.0]: https://github.com/dmstr/document-source-bundle/releases/tag/0.1.0
