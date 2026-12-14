@@ -17,14 +17,17 @@ composer require dmstr/document-source-bundle
 Symfony Flex registers the bundle. Without Flex, add it to `config/bundles.php` after the bundles it builds on:
 
 ```php
+Doctrine\Bundle\DoctrineBundle\DoctrineBundle::class => ['all' => true],
 Doctrine\Bundle\MigrationsBundle\DoctrineMigrationsBundle::class => ['all' => true],
+Symfony\Bundle\SecurityBundle\SecurityBundle::class => ['all' => true],
+ApiPlatform\Symfony\Bundle\ApiPlatformBundle::class => ['all' => true],
 Dmstr\ApiPlatformUtils\ApiPlatformUtilsBundle::class => ['all' => true],
 Dmstr\OpenApiJsonSchema\OpenApiJsonSchemaBundle::class => ['all' => true],
 Dmstr\ApiConfiguration\ApiConfigurationBundle::class => ['all' => true],
 Dmstr\DocumentSource\DocumentSourceBundle::class => ['all' => true],
 ```
 
-The bundle ships no migration of its own; the connections table comes from dmstr/api-configuration-bundle. Upgrading from 0.1: [docs/upgrading.md](docs/upgrading.md).
+The bundle ships no migration of its own; the connections table comes from dmstr/api-configuration-bundle.
 
 ## Configuration
 

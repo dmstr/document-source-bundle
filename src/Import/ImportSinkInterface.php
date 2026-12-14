@@ -13,9 +13,10 @@ namespace Dmstr\DocumentSource\Import;
  * collection behind the scope.
  *
  * A scope is an opaque string the application chooses (for example the id
- * of whatever configures the sync): every document written for it is attributed to it, and
- * {@see deleteVanished()} only ever touches documents of the same scope, so
- * two scopes on the same connection never remove each other's documents.
+ * of whatever configures the sync): every document written for it is
+ * attributed to it, and {@see deleteVanished()} only ever touches documents
+ * of the same scope, so two scopes on the same connection never remove each
+ * other's documents.
  *
  * The bundle never instantiates an implementation: the application aliases
  * this interface to its service.

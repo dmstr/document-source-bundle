@@ -57,6 +57,6 @@ The endpoint of a connection, as reported in the health result, is a `file://` U
 
 ## API client
 
-`createClient()` returns a `FilesystemConnectionClient`, a thin `ApiClientInterface` for the commands that go through the extension registry, such as `app:api:test-connection`. `authenticate()` runs the probe and throws `AuthenticationFailedException` when it fails, `getHealthInfo()` returns the probe result, and the project and todo methods return empty results. Files are read through the source filesystem, see [selection.md](selection.md).
+`createClient()` returns a `FilesystemConnectionClient`, a thin `ApiClientInterface` that exists because `ApiExtensionInterface::createClient()` requires one. `authenticate()` runs the probe and throws `AuthenticationFailedException` when it fails, `getHealthInfo()` returns the probe result, `getProjects()` and `getTodos()` return empty lists and `getTodo()` returns null. `app:api:test-connection` refuses connections whose endpoint type is not `rest`, so it does not test `filesystem` connections (endpoint type `file`); use `app:api-configuration:health` instead. Files are read through the source filesystem, see [selection.md](selection.md).
 
 See also: [console-commands.md](console-commands.md), [configuration.md](configuration.md)
