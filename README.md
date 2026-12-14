@@ -18,7 +18,7 @@ The only storage adapter of this version is `local`. Sync definitions, a sync jo
 
 - PHP >= 8.5
 - Symfony 7.4
-- dmstr/api-configuration-bundle 0.7 and dmstr/openapi-json-schema-bundle 0.5, with what they require (API Platform 4, Doctrine ORM 3, DoctrineMigrationsBundle)
+- dmstr/api-configuration-bundle 0.9 and dmstr/openapi-json-schema-bundle 0.6, with what they require (API Platform 4, Doctrine ORM 3, DoctrineMigrationsBundle)
 - league/flysystem 3
 
 ## Installation
