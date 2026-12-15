@@ -11,10 +11,12 @@ use Dmstr\ApiConfiguration\ApiClient\AuthenticationFailedException;
 
 /**
  * Thin ApiClientInterface adapter for `filesystem` connections, created by
- * {@see FilesystemConnectionType::createClient()}. It exists for the
- * platform commands that go through the extension registry
- * (`app:api:test-connection`); its health info is the probe of the connection type,
- * the project-management methods are no-ops. Reading files goes through
+ * {@see FilesystemConnectionType::createClient()}. It exists because
+ * ApiExtensionInterface::createClient() requires a client; its health info
+ * and authenticate() run the probe of the connection type, the
+ * project-management methods are no-ops. `app:api:test-connection` refuses
+ * `file` connections; check them with `app:api-configuration:health`.
+ * Reading files goes through
  * {@see \Dmstr\DocumentSource\Filesystem\SourceFilesystemFactoryInterface}.
  */
 final class FilesystemConnectionClient implements ApiClientInterface

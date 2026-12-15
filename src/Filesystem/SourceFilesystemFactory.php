@@ -21,7 +21,8 @@ use League\Flysystem\Local\LocalFilesystemAdapter;
  * The operator is only ever read from.
  *
  * The result is never registered as `League\Flysystem\FilesystemOperator`:
- * that service type is the application's document store.
+ * in a host application that service type is usually its own document
+ * storage.
  */
 final class SourceFilesystemFactory implements SourceFilesystemFactoryInterface
 {

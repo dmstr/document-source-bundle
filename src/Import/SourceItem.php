@@ -12,8 +12,8 @@ namespace Dmstr\DocumentSource\Import;
  *
  * The content is a seekable byte stream (php://temp, spills to disk above
  * 2 MB) holding the file's bytes exactly as read: no decoding, no
- * normalisation, NUL bytes and invalid UTF-8 included. The content hash of
- * the document is sha256 of these bytes. {@see contents()} and
+ * normalisation, NUL bytes and invalid UTF-8 included, so a hash over
+ * them identifies the file's content. {@see contents()} and
  * {@see stream()} both rewind, so the item can be read more than once.
  *
  * Immutable apart from the stream position; the withers return copies that
@@ -29,7 +29,7 @@ final readonly class SourceItem
      * @param resource             $stream      readable, seekable stream of the file's bytes
      * @param string               $filename    base name of the file, e.g. `report.pdf`
      * @param array<string, mixed> $metadata    document metadata (e.g. `title`, `description`, `tags`)
-     * @param string|null          $citationUrl URL answers cite (rendered URL template), or null
+     * @param string|null          $citationUrl URL the application links to for this item (e.g. a rendered URL template), or null
      * @param int|null             $lastModified Unix timestamp of the last modification, when the source reports one
      *
      * @throws \InvalidArgumentException for a malformed source key or a non-stream
