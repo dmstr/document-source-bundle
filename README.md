@@ -8,7 +8,7 @@ Symfony bundle for external document sources: file collections that an applicati
 
 ## Installation
 
-Requirements: PHP >= 8.5, Symfony 7.4, Doctrine ORM 3 with DoctrineMigrationsBundle, league/flysystem 3, [dmstr/api-configuration-bundle](https://github.com/dmstr/api-configuration-bundle) ^0.9 and [dmstr/openapi-json-schema-bundle](https://github.com/dmstr/openapi-json-schema-bundle) ^0.6, with what they require (API Platform 4, [dmstr/api-platform-utils-bundle](https://github.com/dmstr/api-platform-utils-bundle)).
+Requirements: PHP >= 8.5, Symfony 7.4, Doctrine ORM 3 with DoctrineMigrationsBundle, league/flysystem 3, [dmstr/api-configuration-bundle](https://github.com/dmstr/api-configuration-bundle) ^0.9 and [dmstr/openapi-json-schema-bundle](https://github.com/dmstr/openapi-json-schema-bundle) ^0.7, with what they require (API Platform 4, [dmstr/api-platform-utils-bundle](https://github.com/dmstr/api-platform-utils-bundle)).
 
 ```bash
 composer require dmstr/document-source-bundle

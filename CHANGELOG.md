@@ -11,6 +11,12 @@ All notable changes to this bundle. The format follows [Keep a Changelog](https:
 - README restructured into Introduction, Installation, Configuration, Usage and Features; the details moved to `docs/` (configuration, connection type, console commands, selection, import port, security, upgrading, development).
 - Docblocks and the descriptions in `filesystem.schema.json` describe the import port and the selection in generic terms instead of the terms of one consuming application. No code, property or schema rule changed.
 
+## [0.2.1] - 2026-12-15
+
+### Changed
+
+- Requires `dmstr/openapi-json-schema-bundle` `^0.7.0`; `^0.6` is no longer allowed. It installs next to `dmstr/api-configuration-bundle` only from the release of that bundle that allows 0.7 as well. The bundle's own code is unchanged: it does not call the dependency's `InputSchemaValidator`, whose exception classes changed in 0.7.0.
+
 ## [0.2.0] - 2026-12-14
 
 Support for the current dmstr dependency lines. This is a minor release because the raised minimums drop the previous lines; the code of the bundle and its public API are unchanged.
@@ -52,6 +58,7 @@ Initial public release.
 - Licence: MIT.
 - PHP >= 8.5, Symfony 7.4, dmstr/api-configuration-bundle 0.7, dmstr/openapi-json-schema-bundle 0.5, Doctrine ORM 3, league/flysystem 3.
 
-[Unreleased]: https://github.com/dmstr/document-source-bundle/compare/0.2.0...HEAD
+[Unreleased]: https://github.com/dmstr/document-source-bundle/compare/0.2.1...HEAD
+[0.2.1]: https://github.com/dmstr/document-source-bundle/compare/0.2.0...0.2.1
 [0.2.0]: https://github.com/dmstr/document-source-bundle/releases/tag/0.2.0
 [0.1.0]: https://github.com/dmstr/document-source-bundle/releases/tag/0.1.0
